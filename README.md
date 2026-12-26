@@ -67,3 +67,20 @@ PySentinel/
 - The dashboard only binds to `127.0.0.1` (your own computer).
 - Do not expose this local monitoring server to a public network.
 - The dashboard contains extra analytics beyond the internship's required core functions.
+
+## 📸 Screenshots
+
+### Main Dashboard
+![PySentinel Dashboard](screenshots/dashboard.png)
+
+### Dashboard Overview
+![Dashboard Details](screenshots/dashboard2.png)
+
+### Health Logs
+![Health Logs](screenshots/health_logs.png)
+
+### Log File
+![Log File](screenshots/Log_file.png)
+
+### Settings
+![Settings](screenshots/settings.png)
